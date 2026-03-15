@@ -1,0 +1,4 @@
+efaa84416cf59f36f7c1b45bd12988dcf0112288f588a9fd5c0fbca6d309e9d9  artifacts/k3s-v1.34.5+k3s1/k3s-amd64
+46177d4c99440b4c0311b67233823a8e8a2fc09693f6c89af1a7161e152fbfad  artifacts/k3s-v1.34.5+k3s1/k3s-install.sh
+2b6c808b5661dcb0bbcd7e6b4eec347e9d7bea525cf5d00dc35b977bb9dcaa76  artifacts/k3s-v1.34.5+k3s1/sha256sum-amd64.txt
+e152cd7ed322a10be8f99e072df7ddb26596d634f3b686c0f88b54fbae562a82  artifacts/kuboard-v3/kuboard-v3-upstream.yaml

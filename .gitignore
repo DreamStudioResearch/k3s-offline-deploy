@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+._*
+
+# sensitive kubeconfig
+kubeconfig-k3s.yaml
+
+# optional local env files
+.env
+*.local

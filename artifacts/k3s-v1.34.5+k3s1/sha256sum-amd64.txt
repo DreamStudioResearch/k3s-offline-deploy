@@ -1,0 +1,4 @@
+bf4e3385058d9ffca67b77b463ded01c2ccd090c92992ad43f085540d26634d4  k3s-airgap-images-amd64.tar
+c4b6795a54bb193ea4b156c76a742dd4f93e03bbd03b739d8356d7298aa8a9be  k3s-airgap-images-amd64.tar.gz
+dbc5a1a69162b37544ea7f4d04208355f57c696b98bb7ae47a3080c84d90debf  k3s-airgap-images-amd64.tar.zst
+efaa84416cf59f36f7c1b45bd12988dcf0112288f588a9fd5c0fbca6d309e9d9  k3s
