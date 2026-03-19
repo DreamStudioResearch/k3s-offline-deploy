@@ -22,6 +22,14 @@ SSH_OPTS=(
   -o ConnectTimeout=8
 )
 
+SCP_OPTS=(
+  -i "${SSH_KEY}"
+  -P "${SSH_PORT}"
+  -o StrictHostKeyChecking=no
+  -o UserKnownHostsFile=/dev/null
+  -o ConnectTimeout=8
+)
+
 require_cmd() {
   command -v "$1" >/dev/null 2>&1 || {
     echo "缺少命令: $1" >&2
@@ -105,7 +113,7 @@ EOF
 
 prepare_new_node() {
   echo "== 准备新节点 ${NEW_NODE_IP} =="
-  scp "${SSH_OPTS[@]}" \
+  scp "${SCP_OPTS[@]}" \
     "${ARTIFACT_DIR}/k3s-amd64" \
     "${ARTIFACT_DIR}/k3s-install.sh" \
     "${REGISTRY_TMP}" \
@@ -117,7 +125,7 @@ prepare_new_node() {
     sed -ri '/\\sswap\\s/s/^#?/#/' /etc/fstab || true
     mkdir -p /etc/rancher/k3s
     install -m 755 /tmp/k3s-amd64 /usr/local/bin/k3s
-    install -m 755 /tmp/k3s-install.sh /tmp/k3s-install.sh
+    chmod 755 /tmp/k3s-install.sh
     install -m 644 /tmp/$(basename "${REGISTRY_TMP}") /etc/rancher/k3s/registries.yaml
     install -m 644 /tmp/$(basename "${K3S_CFG_TMP}") /etc/rancher/k3s/config.yaml
   "
